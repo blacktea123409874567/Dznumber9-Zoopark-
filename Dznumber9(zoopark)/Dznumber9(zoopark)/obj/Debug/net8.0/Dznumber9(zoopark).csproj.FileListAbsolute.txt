@@ -1,0 +1,14 @@
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\obj\Debug\net8.0\Dznumber9(zoopark).GeneratedMSBuildEditorConfig.editorconfig
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\obj\Debug\net8.0\Dznumber9(zoopark).AssemblyInfoInputs.cache
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\obj\Debug\net8.0\Dznumber9(zoopark).AssemblyInfo.cs
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\obj\Debug\net8.0\Dznumber9(zoopark).csproj.CoreCompileInputs.cache
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\bin\Debug\net8.0\Dznumber9(zoopark).exe
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\bin\Debug\net8.0\Dznumber9(zoopark).deps.json
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\bin\Debug\net8.0\Dznumber9(zoopark).runtimeconfig.json
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\bin\Debug\net8.0\Dznumber9(zoopark).dll
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\bin\Debug\net8.0\Dznumber9(zoopark).pdb
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\obj\Debug\net8.0\Dznumber9(zoopark).dll
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\obj\Debug\net8.0\refint\Dznumber9(zoopark).dll
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\obj\Debug\net8.0\Dznumber9(zoopark).pdb
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\obj\Debug\net8.0\Dznumber9(zoopark).genruntimeconfig.cache
+E:\vs_project\Dznumber9(zoopark)\Dznumber9(zoopark)\obj\Debug\net8.0\ref\Dznumber9(zoopark).dll
